@@ -16,16 +16,16 @@
       "hold": 63,
       "market_aud": null,
       "tier": "WATCH",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     "op-op18": {
       "combined": 42,
       "en_release": "2026-11-20",
       "flip": 42,
       "hold": 53,
-      "market_aud": 334.795,
+      "market_aud": 330.0,
       "tier": "WATCH",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     "op-op19": {
       "combined": 42,
@@ -34,7 +34,7 @@
       "hold": 53,
       "market_aud": null,
       "tier": "WATCH",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     "pkm-aura-seeker-en": {
       "combined": 42,
@@ -43,7 +43,7 @@
       "hold": 45,
       "market_aud": null,
       "tier": "WATCH",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     "pkm-delta-reign": {
       "combined": 41,
